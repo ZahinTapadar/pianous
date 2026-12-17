@@ -1,0 +1,88 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Pianous • Learn piano</title>
+    <link rel="icon" href="./pip.svg" />
+    <script type="module" crossorigin src="./assets/index-cyCAd3FL.js"></script>
+    <link rel="stylesheet" crossorigin href="./assets/index-B-79e3i8.css">
+  </head>
+  <body>
+    <header>
+      <div class="wrap">
+        <strong><img src="./pip.svg" alt="" />Pianous</strong>
+        <nav>
+          <button id="learn"><i data-lucide="graduation-cap"></i>Learn</button
+          ><button id="songs"><i data-lucide="music"></i>Songs</button
+          ><button id="free"><i data-lucide="piano"></i>Free play</button>
+        </nav>
+        <aside>
+          <button id="stars" aria-label="My stars">
+            <i data-lucide="star"></i><span>0</span></button
+          ><button id="settings" aria-label="Settings">
+            <i data-lucide="settings"></i>
+          </button>
+        </aside>
+      </div>
+    </header>
+    <main class="wrap">
+      <section class="heading">
+        <button id="list" aria-label="Open lesson list">
+          <i data-lucide="list"></i>
+        </button>
+        <div>
+          <small></small>
+          <h1></h1>
+        </div>
+        <div id="progress">
+          <div id="track"></div>
+          <span></span>
+        </div>
+      </section>
+      <article>
+        <div id="sky">
+          <div id="coach">
+            <img src="./pip.svg" alt="Pip" />
+            <div role="status"></div>
+          </div>
+          <div id="roll"></div>
+          <div id="sheet"></div>
+          <div class="view">
+            <button id="fall">
+              <i data-lucide="chart-no-axes-column"></i>Falling notes</button
+            ><button id="read"><i data-lucide="music-2"></i>Sheet music</button>
+          </div>
+          <button id="expand" aria-label="Toggle fullscreen">
+            <i data-lucide="maximize"></i>
+          </button>
+        </div>
+        <div id="keys"></div>
+        <footer>
+          <div>
+            <button id="restart" aria-label="Start over">
+              <i data-lucide="rotate-ccw"></i></button
+            ><button id="speed">
+              <i data-lucide="gauge"></i><span>1×</span>
+            </button>
+          </div>
+          <button id="listen">
+            <i data-lucide="play"></i><span>Listen</span>
+          </button>
+          <div>
+            <button id="labels"><i data-lucide="tags"></i>Labels</button
+            ><button id="sound" aria-label="Toggle sound">
+              <i data-lucide="volume-2"></i>
+            </button>
+          </div>
+        </footer>
+      </article>
+      <div id="hint"><i data-lucide="lightbulb"></i><span></span></div>
+    </main>
+    <dialog>
+      <button id="close" aria-label="Close"><i data-lucide="x"></i></button>
+      <h2></h2>
+      <section></section>
+    </dialog>
+  </body>
+</html>

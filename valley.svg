@@ -1,0 +1,448 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1400 390" width="1400" height="390" preserveAspectRatio="none">
+  <defs>
+    <!-- Midcentury storybook sky: light periwinkle fading to warm peach horizon -->
+    <linearGradient id="skyGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#B4C2F2"/>
+      <stop offset="28%" stop-color="#C7CDF2"/>
+      <stop offset="56%" stop-color="#DFD2EC"/>
+      <stop offset="78%" stop-color="#F5D7CE"/>
+      <stop offset="100%" stop-color="#FDE4CE"/>
+    </linearGradient>
+
+    <!-- Soft horizon glow centered in the valley -->
+    <radialGradient id="horizonGlow" cx="0.5" cy="0.78" r="0.52" fx="0.5" fy="0.78">
+      <stop offset="0%" stop-color="#FFF0DF" stop-opacity="0.75"/>
+      <stop offset="55%" stop-color="#FDE2CC" stop-opacity="0.35"/>
+      <stop offset="100%" stop-color="#FDE2CC" stop-opacity="0"/>
+    </radialGradient>
+
+    <!-- Cloud soft cream gradients -->
+    <linearGradient id="cloudCream" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFBF5"/>
+      <stop offset="72%" stop-color="#FDF2E7"/>
+      <stop offset="100%" stop-color="#F7DFD2"/>
+    </linearGradient>
+
+    <linearGradient id="cloudBackCream" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FAF2EE" stop-opacity="0.88"/>
+      <stop offset="100%" stop-color="#F3D9D6" stop-opacity="0.72"/>
+    </linearGradient>
+
+    <!-- Far alpine lavender gradients -->
+    <linearGradient id="farPeakGrad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#C2B8E8"/>
+      <stop offset="65%" stop-color="#D2C4E8"/>
+      <stop offset="100%" stop-color="#EAD2DC"/>
+    </linearGradient>
+
+    <!-- Mid alpine sunlit & shadow lavender planes -->
+    <linearGradient id="peakLight" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#A898DB"/>
+      <stop offset="60%" stop-color="#B9A9E0"/>
+      <stop offset="100%" stop-color="#D9C4E1"/>
+    </linearGradient>
+
+    <linearGradient id="peakShadow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8775C2"/>
+      <stop offset="65%" stop-color="#9A88CC"/>
+      <stop offset="100%" stop-color="#BFAED9"/>
+    </linearGradient>
+
+    <!-- Snow cap gradients -->
+    <linearGradient id="snowLight" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FFFDF9"/>
+      <stop offset="100%" stop-color="#F4ECF7"/>
+    </linearGradient>
+
+    <linearGradient id="snowShadow" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#EAE3F7"/>
+      <stop offset="100%" stop-color="#D1C7EA"/>
+    </linearGradient>
+
+    <!-- Valley mist veil -->
+    <linearGradient id="valleyMist" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#FDE4D1" stop-opacity="0"/>
+      <stop offset="55%" stop-color="#FCE4D5" stop-opacity="0.48"/>
+      <stop offset="100%" stop-color="#F4D7DE" stop-opacity="0.18"/>
+    </linearGradient>
+
+    <!-- Rolling foothill purple gradients -->
+    <linearGradient id="hill1Grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#9B83C7"/>
+      <stop offset="100%" stop-color="#876EB8"/>
+    </linearGradient>
+
+    <linearGradient id="hill2Grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#8268B5"/>
+      <stop offset="100%" stop-color="#6F56A3"/>
+    </linearGradient>
+
+    <linearGradient id="hill3Grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#684E9C"/>
+      <stop offset="100%" stop-color="#563E8A"/>
+    </linearGradient>
+
+    <linearGradient id="hill4Grad" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#503982"/>
+      <stop offset="100%" stop-color="#3F2B6D"/>
+    </linearGradient>
+
+    <!-- Evergreen gradients -->
+    <linearGradient id="pineBack" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#4A347A"/>
+      <stop offset="100%" stop-color="#382563"/>
+    </linearGradient>
+
+    <linearGradient id="pineMid" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#3B2768"/>
+      <stop offset="100%" stop-color="#2B1B51"/>
+    </linearGradient>
+
+    <linearGradient id="pineFront" x1="0" y1="0" x2="0" y2="1">
+      <stop offset="0%" stop-color="#2B1A52"/>
+      <stop offset="100%" stop-color="#1E103D"/>
+    </linearGradient>
+  </defs>
+
+  <!-- 1. SKY BACKDROP -->
+  <rect width="1400" height="390" fill="url(#skyGrad)"/>
+  <rect width="1400" height="390" fill="url(#horizonGlow)"/>
+
+  <!-- 2. SMALL FOUR-POINT STARS (tucked in outer periwinkle sky, leaving center 45% serene) -->
+  <g id="stars" fill="#FFF9F0">
+    <!-- Left sky stars -->
+    <path d="M58 26 Q58 34 66 34 Q58 34 58 42 Q58 34 50 34 Q58 34 58 26 Z" opacity="0.88"/>
+    <path d="M132 16 Q132 21 137 21 Q132 21 132 26 Q132 21 127 21 Q132 21 132 16 Z" opacity="0.72"/>
+    <path d="M214 38 Q214 45 221 45 Q214 45 214 52 Q214 45 207 45 Q214 45 214 38 Z" opacity="0.82"/>
+    <path d="M286 20 Q286 25 291 25 Q286 25 286 30 Q286 25 281 25 Q286 25 286 20 Z" opacity="0.68"/>
+    <path d="M352 46 Q352 51 357 51 Q352 51 352 56 Q352 51 347 51 Q352 51 352 46 Z" opacity="0.60"/>
+    <path d="M96 72 Q96 76 100 76 Q96 76 96 80 Q96 76 92 76 Q96 76 96 72 Z" opacity="0.62"/>
+    <path d="M312 82 Q312 86 316 86 Q312 86 312 90 Q312 86 308 86 Q312 86 312 82 Z" opacity="0.54"/>
+
+    <!-- Right sky stars -->
+    <path d="M1340 24 Q1340 32 1348 32 Q1340 32 1340 40 Q1340 32 1332 32 Q1340 32 1340 24 Z" opacity="0.88"/>
+    <path d="M1264 15 Q1264 20 1269 20 Q1264 20 1264 25 Q1264 20 1259 20 Q1264 20 1264 15 Z" opacity="0.72"/>
+    <path d="M1182 40 Q1182 47 1189 47 Q1182 47 1182 54 Q1182 47 1175 47 Q1182 47 1182 40 Z" opacity="0.84"/>
+    <path d="M1108 21 Q1108 26 1113 26 Q1108 26 1108 31 Q1108 26 1103 26 Q1108 26 1108 21 Z" opacity="0.66"/>
+    <path d="M1044 48 Q1044 53 1049 53 Q1044 53 1044 58 Q1044 53 1039 53 Q1044 53 1044 48 Z" opacity="0.58"/>
+    <path d="M1302 74 Q1302 78 1306 78 Q1302 78 1302 82 Q1302 78 1298 78 Q1302 78 1302 74 Z" opacity="0.62"/>
+    <path d="M1086 86 Q1086 90 1090 90 Q1086 90 1086 94 Q1086 90 1082 90 Q1086 90 1086 86 Z" opacity="0.52"/>
+  </g>
+
+  <!-- 3. SOFT CREAM STYLIZED MIDCENTURY CLOUDS NEAR EDGES -->
+  <g id="clouds">
+    <!-- Left distant background cloud -->
+    <path d="M175 112 L338 112 C345 112 350 106 348 100 C346 93 338 90 331 92 C328 80 315 73 302 77 C295 66 279 62 266 68 C254 64 240 70 236 82 C226 81 217 87 215 96 C206 94 196 99 194 106 C185 105 178 108 175 112 Z" fill="url(#cloudBackCream)"/>
+
+    <!-- Left main stylized storybook cloud -->
+    <path d="M26 96 L246 96 C255 96 260 88 256 80 C252 73 243 70 234 73 C230 57 215 47 198 50 C188 34 166 28 148 37 C134 26 112 28 100 42 C85 39 70 48 66 62 C52 60 39 68 37 81 C29 81 22 88 26 96 Z" fill="url(#cloudCream)"/>
+
+    <!-- Left lower small wisp -->
+    <path d="M44 134 L162 134 C168 134 171 129 169 124 C166 119 159 117 153 119 C149 109 137 104 126 108 C117 100 102 101 94 110 C84 108 73 113 70 122 C60 121 50 126 44 134 Z" fill="url(#cloudBackCream)" opacity="0.82"/>
+
+    <!-- Right distant background cloud -->
+    <path d="M1054 114 L1224 114 C1228 108 1221 102 1212 103 C1208 94 1197 90 1188 93 C1184 81 1171 75 1159 79 C1149 67 1130 65 1118 74 C1106 71 1093 77 1089 89 C1080 87 1070 92 1068 100 C1059 100 1052 107 1054 114 Z" fill="url(#cloudBackCream)"/>
+
+    <!-- Right main stylized storybook cloud -->
+    <path d="M1148 92 L1374 92 C1379 84 1372 77 1363 77 C1360 64 1346 56 1332 59 C1326 43 1308 35 1291 41 C1278 26 1254 25 1240 38 C1225 32 1205 38 1197 53 C1183 51 1169 60 1166 74 C1156 74 1147 82 1148 92 Z" fill="url(#cloudCream)"/>
+
+    <!-- Right lower small wisp -->
+    <path d="M1236 132 L1356 132 C1360 125 1353 119 1344 120 C1340 110 1328 105 1317 109 C1309 100 1294 100 1286 109 C1275 106 1264 111 1260 120 C1251 119 1240 124 1236 132 Z" fill="url(#cloudBackCream)" opacity="0.82"/>
+  </g>
+
+  <!-- 4. FAR DISTANT LAVENDER ALPINE RANGE (soft framing + very low peaceful center saddle) -->
+  <g id="far-alpine-range">
+    <path d="M-10 295 L-10 175 L58 122 L126 164 L208 116 L284 176 L354 152 L438 238 C495 272 568 282 700 282 C832 282 905 272 962 238 L1046 152 L1116 176 L1192 116 L1274 164 L1342 122 L1410 175 L1410 295 Z" fill="url(#farPeakGrad)"/>
+
+    <!-- Far shadow facets for subtle depth -->
+    <polygon points="58,122 126,164 104,242 54,232" fill="#AE9FDE" opacity="0.48"/>
+    <polygon points="208,116 284,176 254,246 202,226" fill="#AE9FDE" opacity="0.45"/>
+    <polygon points="1192,116 1116,176 1146,246 1198,226" fill="#AE9FDE" opacity="0.45"/>
+    <polygon points="1342,122 1274,164 1296,242 1346,232" fill="#AE9FDE" opacity="0.48"/>
+
+    <!-- Delicate distant snow glints on far peaks -->
+    <polygon points="208,116 184,136 196,133 206,143 218,134 232,140" fill="#F8F1F8" opacity="0.78"/>
+    <polygon points="1192,116 1168,140 1182,134 1194,143 1204,133 1216,136" fill="#F8F1F8" opacity="0.78"/>
+  </g>
+
+  <!-- 5. MAIN LAYERED ALPINE PEAKS WITH SNOW CAPS AT SIDES -->
+  <g id="main-alpine-peaks">
+    <!-- Left Peak L2 (outer left) -->
+    <g id="peak-l2">
+      <polygon points="-25,300 54,132 155,290" fill="url(#peakLight)"/>
+      <polygon points="54,132 82,224 155,290 66,296" fill="url(#peakShadow)"/>
+      <!-- Snow cap -->
+      <polygon points="54,132 23,198 39,192 50,206 64,191 79,202 89,195" fill="url(#snowLight)"/>
+      <polygon points="54,132 64,191 79,202 89,195" fill="url(#snowShadow)" opacity="0.88"/>
+    </g>
+
+    <!-- Left Peak L1 (hero left alpine peak) -->
+    <g id="peak-l1">
+      <polygon points="48,302 168,90 320,295" fill="url(#peakLight)"/>
+      <polygon points="168,90 198,195 320,295 174,302" fill="url(#peakShadow)"/>
+      <!-- Stylized midcentury snow cap -->
+      <polygon points="168,90 120,175 139,168 154,185 170,164 188,180 202,169 221,179" fill="url(#snowLight)"/>
+      <polygon points="168,90 170,164 188,180 202,169 221,179" fill="url(#snowShadow)" opacity="0.9"/>
+    </g>
+
+    <!-- Left Peak L3 (inner shoulder sloping cleanly before center 45%) -->
+    <g id="peak-l3">
+      <polygon points="196,304 294,166 416,294" fill="url(#peakLight)"/>
+      <polygon points="294,166 314,238 416,294 298,304" fill="url(#peakShadow)"/>
+      <!-- Snow cap -->
+      <polygon points="294,166 264,209 278,205 292,216 306,204 323,213" fill="url(#snowLight)"/>
+      <polygon points="294,166 292,216 306,204 323,213" fill="url(#snowShadow)" opacity="0.88"/>
+    </g>
+
+    <!-- Right Peak R2 (outer right) -->
+    <g id="peak-r2">
+      <polygon points="1245,290 1346,130 1425,300" fill="url(#peakLight)"/>
+      <polygon points="1346,130 1334,296 1245,290 1318,224" fill="url(#peakShadow)"/>
+      <!-- Snow cap -->
+      <polygon points="1346,130 1311,193 1321,200 1336,189 1350,204 1361,190 1377,196" fill="url(#snowLight)"/>
+      <polygon points="1346,130 1311,193 1321,200 1336,189" fill="url(#snowShadow)" opacity="0.88"/>
+    </g>
+
+    <!-- Right Peak R1 (hero right alpine peak) -->
+    <g id="peak-r1">
+      <polygon points="1080,295 1232,88 1352,302" fill="url(#peakLight)"/>
+      <polygon points="1232,88 1226,302 1080,295 1202,193" fill="url(#peakShadow)"/>
+      <!-- Stylized midcentury snow cap -->
+      <polygon points="1232,88 1179,177 1198,167 1212,178 1230,162 1246,183 1261,166 1280,173" fill="url(#snowLight)"/>
+      <polygon points="1232,88 1179,177 1198,167 1212,178 1230,162" fill="url(#snowShadow)" opacity="0.9"/>
+    </g>
+
+    <!-- Right Peak R3 (inner shoulder sloping cleanly before center 45%) -->
+    <g id="peak-r3">
+      <polygon points="984,294 1106,164 1204,304" fill="url(#peakLight)"/>
+      <polygon points="1106,164 1102,304 984,294 1086,236" fill="url(#peakShadow)"/>
+      <!-- Snow cap -->
+      <polygon points="1106,164 1077,211 1094,202 1108,214 1122,203 1136,207" fill="url(#snowLight)"/>
+      <polygon points="1106,164 1077,211 1094,202 1108,214" fill="url(#snowShadow)" opacity="0.88"/>
+    </g>
+  </g>
+
+  <!-- Soft atmospheric valley mist at base of alpine peaks -->
+  <rect x="0" y="232" width="1400" height="84" fill="url(#valleyMist)"/>
+
+  <!-- 6. ROLLING PURPLE FOOTHILLS (higher on sides, low and calm across center 45%) -->
+  <g id="foothills">
+    <!-- Foothill layer 1 (distant soft purple) -->
+    <path d="M-10 390 L-10 250 C95 232 215 248 335 276 C435 298 555 298 700 296 C845 298 965 298 1065 276 C1185 248 1305 232 1410 250 L1410 390 Z" fill="url(#hill1Grad)"/>
+
+    <!-- Foothill layer 2 (mid-back plum-lavender) -->
+    <path d="M-10 390 L-10 278 C85 266 190 252 295 278 C402 304 525 316 700 315 C875 316 998 304 1105 278 C1210 252 1315 266 1410 278 L1410 390 Z" fill="url(#hill2Grad)"/>
+    <!-- Subtle sunlit ridge rim -->
+    <path d="M-10 278 C85 266 190 252 295 278 C402 304 525 316 700 315 C875 316 998 304 1105 278 C1210 252 1315 266 1410 278" fill="none" stroke="#A68FD3" stroke-width="1.8" opacity="0.48"/>
+
+    <!-- Foothill layer 3 (mid-front rich purple) -->
+    <path d="M-10 390 L-10 282 C105 268 228 292 355 318 C472 342 588 338 700 336 C812 338 928 342 1045 318 C1172 292 1295 268 1410 282 L1410 390 Z" fill="url(#hill3Grad)"/>
+    <path d="M-10 282 C105 268 228 292 355 318 C472 342 588 338 700 336 C812 338 928 342 1045 318 C1172 292 1295 268 1410 282" fill="none" stroke="#8C71C0" stroke-width="1.6" opacity="0.45"/>
+
+    <!-- Foothill layer 4 (foreground deep storybook violet meadow) -->
+    <path d="M-10 390 L-10 302 C95 292 208 312 325 338 C438 362 566 360 700 359 C834 360 962 362 1075 338 C1192 312 1305 292 1410 302 L1410 390 Z" fill="url(#hill4Grad)"/>
+    <path d="M-10 302 C95 292 208 312 325 338 C438 362 566 360 700 359 C834 360 962 362 1075 338 C1192 312 1305 292 1410 302" fill="none" stroke="#7056A8" stroke-width="1.6" opacity="0.42"/>
+  </g>
+
+  <!-- 7. DETAILED CLUSTERS OF DARK VIOLET EVERGREENS AT EDGES -->
+  <g id="evergreens-left">
+    <!-- Inner back-ridge evergreens tapering cleanly toward valley (x: 245..345) -->
+    <g fill="url(#pineBack)">
+      <rect x="331" y="308" width="4" height="16" fill="#291A4A"/>
+      <polygon points="333,262 319,286 325,286 315,302 323,302 312,315 354,315 343,302 351,302 341,286 347,286"/>
+
+      <rect x="303" y="304" width="4" height="16" fill="#291A4A"/>
+      <polygon points="305,250 289,277 296,277 285,294 294,294 282,310 328,310 316,294 325,294 314,277 321,277"/>
+
+      <rect x="266" y="294" width="5" height="20" fill="#291A4A"/>
+      <polygon points="268.5,232 250,263 258,263 245,284 256,284 242,302 295,302 281,284 292,284 279,263 287,263"/>
+    </g>
+
+    <!-- Midground dense evergreen cluster (x: 130..255) -->
+    <g fill="url(#pineMid)">
+      <rect x="234" y="308" width="5" height="22" fill="#211240"/>
+      <polygon points="236.5,238 216,271 224,271 210,293 221,293 207,315 266,315 252,293 263,293 249,271 257,271"/>
+      <polygon points="236.5,238 216,271 224,271 210,293 221,293 207,315 236.5,315" fill="#4A347B" opacity="0.32"/>
+
+      <rect x="195" y="296" width="6" height="24" fill="#211240"/>
+      <polygon points="198,214 174,252 184,252 167,277 180,277 163,304 233,304 216,277 229,277 212,252 222,252"/>
+      <polygon points="198,214 174,252 184,252 167,277 180,277 163,304 198,304" fill="#4A347B" opacity="0.32"/>
+
+      <rect x="152" y="292" width="6" height="24" fill="#211240"/>
+      <polygon points="155,224 134,257 143,257 128,279 139,279 125,301 185,301 171,279 182,279 167,257 176,257"/>
+    </g>
+
+    <!-- Foreground tall framing evergreens (x: 0..145) -->
+    <g fill="url(#pineFront)">
+      <rect x="115" y="314" width="7" height="28" fill="#180C33"/>
+      <polygon points="118.5,198 92,240 103,240 84,269 98,269 78,298 94,298 73,324 164,324 143,298 159,298 139,269 153,269 134,240 145,240"/>
+      <polygon points="118.5,198 92,240 103,240 84,269 98,269 78,298 94,298 73,324 118.5,324" fill="#3D296D" opacity="0.34"/>
+
+      <rect x="66" y="308" width="8" height="32" fill="#180C33"/>
+      <polygon points="70,176 40,224 53,224 31,257 47,257 24,290 42,290 20,319 120,319 98,290 116,290 93,257 109,257 87,224 100,224"/>
+      <polygon points="70,176 40,224 53,224 31,257 47,257 24,290 42,290 20,319 70,319" fill="#3D296D" opacity="0.36"/>
+
+      <rect x="18" y="316" width="8" height="30" fill="#180C33"/>
+      <polygon points="22,196 -6,242 6,242 -14,274 2,274 -18,306 0,306 -20,330 66,330 46,306 64,306 44,274 60,274 40,242 52,242"/>
+      <polygon points="22,196 -6,242 6,242 -14,274 2,274 -18,306 0,306 -20,330 22,330" fill="#3D296D" opacity="0.34"/>
+
+      <!-- Small foreground sapling near left cluster foot -->
+      <rect x="167" y="324" width="4" height="14" fill="#180C33"/>
+      <polygon points="169,282 154,304 161,304 149,320 158,320 147,333 191,333 180,320 189,320 177,304 184,304"/>
+    </g>
+  </g>
+
+  <g id="evergreens-right">
+    <!-- Inner back-ridge evergreens tapering cleanly toward valley (x: 1055..1155) -->
+    <g fill="url(#pineBack)">
+      <rect x="1065" y="308" width="4" height="16" fill="#291A4A"/>
+      <polygon points="1067,264 1053,287 1059,287 1049,303 1057,303 1046,315 1088,315 1077,303 1085,303 1075,287 1081,287"/>
+
+      <rect x="1095" y="303" width="4" height="17" fill="#291A4A"/>
+      <polygon points="1097,248 1081,275 1088,275 1077,293 1086,293 1074,309 1120,309 1108,293 1117,293 1106,275 1113,275"/>
+
+      <rect x="1132" y="294" width="5" height="20" fill="#291A4A"/>
+      <polygon points="1134.5,230 1116,261 1124,261 1111,282 1122,282 1108,301 1161,301 1147,282 1158,282 1145,261 1153,261"/>
+    </g>
+
+    <!-- Midground dense evergreen cluster (x: 1145..1275) -->
+    <g fill="url(#pineMid)">
+      <rect x="1162" y="308" width="5" height="22" fill="#211240"/>
+      <polygon points="1164.5,236 1144,269 1152,269 1138,291 1149,291 1135,314 1194,314 1180,291 1191,291 1177,269 1185,269"/>
+      <polygon points="1164.5,236 1144,269 1152,269 1138,291 1149,291 1135,314 1164.5,314" fill="#4A347B" opacity="0.32"/>
+
+      <rect x="1202" y="296" width="6" height="24" fill="#211240"/>
+      <polygon points="1205,212 1181,250 1191,250 1174,275 1187,275 1170,303 1240,303 1223,275 1236,275 1219,250 1229,250"/>
+      <polygon points="1205,212 1181,250 1191,250 1174,275 1187,275 1170,303 1205,303" fill="#4A347B" opacity="0.32"/>
+
+      <rect x="1245" y="292" width="6" height="24" fill="#211240"/>
+      <polygon points="1248,224 1227,257 1236,257 1221,279 1232,279 1218,301 1278,301 1264,279 1275,279 1260,257 1269,257"/>
+    </g>
+
+    <!-- Foreground tall framing evergreens (x: 1255..1400) -->
+    <g fill="url(#pineFront)">
+      <rect x="1280" y="314" width="7" height="28" fill="#180C33"/>
+      <polygon points="1283.5,196 1257,238 1268,238 1249,267 1263,267 1243,296 1259,296 1238,324 1329,324 1308,296 1324,296 1304,267 1318,267 1299,238 1310,238"/>
+      <polygon points="1283.5,196 1257,238 1268,238 1249,267 1263,267 1243,296 1259,296 1238,324 1283.5,324" fill="#3D296D" opacity="0.34"/>
+
+      <rect x="1328" y="308" width="8" height="32" fill="#180C33"/>
+      <polygon points="1332,174 1302,222 1315,222 1293,255 1309,255 1286,288 1304,288 1282,319 1382,319 1360,288 1378,288 1355,255 1371,255 1349,222 1362,222"/>
+      <polygon points="1332,174 1302,222 1315,222 1293,255 1309,255 1286,288 1304,288 1282,319 1332,319" fill="#3D296D" opacity="0.36"/>
+
+      <rect x="1376" y="316" width="8" height="30" fill="#180C33"/>
+      <polygon points="1380,198 1352,244 1364,244 1344,276 1360,276 1340,308 1358,308 1338,330 1424,330 1404,308 1422,308 1402,276 1418,276 1398,244 1410,244"/>
+      <polygon points="1380,198 1352,244 1364,244 1344,276 1360,276 1340,308 1358,308 1338,330 1380,330" fill="#3D296D" opacity="0.34"/>
+
+      <!-- Small foreground sapling near right cluster foot -->
+      <rect x="1229" y="324" width="4" height="14" fill="#180C33"/>
+      <polygon points="1231,284 1216,306 1223,306 1211,322 1220,322 1209,334 1253,334 1242,322 1251,322 1239,306 1246,306"/>
+    </g>
+  </g>
+
+  <!-- 8. TINY FLOWER FLECKS IN FOREGROUND PURPLE MEADOWS -->
+  <g id="flower-flecks">
+    <!-- Left meadow stylized tiny blossoms & flecks -->
+    <g transform="translate(46,356)">
+      <circle cx="0" cy="-2.4" r="1.7" fill="#FDE4CF"/>
+      <circle cx="2.4" cy="0" r="1.7" fill="#FDE4CF"/>
+      <circle cx="0" cy="2.4" r="1.7" fill="#FDE4CF"/>
+      <circle cx="-2.4" cy="0" r="1.7" fill="#FDE4CF"/>
+      <circle cx="0" cy="0" r="1.2" fill="#F6C57D"/>
+    </g>
+    <g transform="translate(108,368)">
+      <circle cx="0" cy="-2.2" r="1.6" fill="#F8CCD9"/>
+      <circle cx="2.2" cy="0" r="1.6" fill="#F8CCD9"/>
+      <circle cx="0" cy="2.2" r="1.6" fill="#F8CCD9"/>
+      <circle cx="-2.2" cy="0" r="1.6" fill="#F8CCD9"/>
+      <circle cx="0" cy="0" r="1.1" fill="#FCE7B2"/>
+    </g>
+    <g transform="translate(184,358)">
+      <circle cx="0" cy="-2.2" r="1.5" fill="#EDE1FA"/>
+      <circle cx="2.2" cy="0" r="1.5" fill="#EDE1FA"/>
+      <circle cx="0" cy="2.2" r="1.5" fill="#EDE1FA"/>
+      <circle cx="-2.2" cy="0" r="1.5" fill="#EDE1FA"/>
+      <circle cx="0" cy="0" r="1.0" fill="#F6C57D"/>
+    </g>
+    <g transform="translate(262,366)">
+      <circle cx="0" cy="-2.2" r="1.6" fill="#FDE4CF"/>
+      <circle cx="2.2" cy="0" r="1.6" fill="#FDE4CF"/>
+      <circle cx="0" cy="2.2" r="1.6" fill="#FDE4CF"/>
+      <circle cx="-2.2" cy="0" r="1.6" fill="#FDE4CF"/>
+      <circle cx="0" cy="0" r="1.1" fill="#F6C57D"/>
+    </g>
+    <g transform="translate(332,374)">
+      <circle cx="0" cy="-2.0" r="1.4" fill="#F8CCD9"/>
+      <circle cx="2.0" cy="0" r="1.4" fill="#F8CCD9"/>
+      <circle cx="0" cy="2.0" r="1.4" fill="#F8CCD9"/>
+      <circle cx="-2.0" cy="0" r="1.4" fill="#F8CCD9"/>
+      <circle cx="0" cy="0" r="1.0" fill="#FCE7B2"/>
+    </g>
+
+    <!-- Left tiny single-dot flecks -->
+    <circle cx="28" cy="342" r="1.7" fill="#F8CCD9" opacity="0.88"/>
+    <circle cx="72" cy="348" r="1.5" fill="#FCE7B2" opacity="0.86"/>
+    <circle cx="88" cy="378" r="1.8" fill="#FDE4CF" opacity="0.9"/>
+    <circle cx="136" cy="352" r="1.5" fill="#EDE1FA" opacity="0.85"/>
+    <circle cx="156" cy="376" r="1.7" fill="#F8CCD9" opacity="0.88"/>
+    <circle cx="218" cy="374" r="1.6" fill="#FCE7B2" opacity="0.86"/>
+    <circle cx="238" cy="346" r="1.4" fill="#FDE4CF" opacity="0.82"/>
+    <circle cx="294" cy="354" r="1.5" fill="#EDE1FA" opacity="0.82"/>
+    <circle cx="312" cy="380" r="1.6" fill="#FDE4CF" opacity="0.85"/>
+    <circle cx="364" cy="364" r="1.5" fill="#FCE7B2" opacity="0.78"/>
+
+    <!-- Subtle low meadow flecks near bottom edge (kept very low & sparse in center 45%) -->
+    <circle cx="442" cy="376" r="1.4" fill="#EDE1FA" opacity="0.65"/>
+    <circle cx="528" cy="380" r="1.3" fill="#FDE4CF" opacity="0.60"/>
+    <circle cx="868" cy="379" r="1.3" fill="#FDE4CF" opacity="0.60"/>
+    <circle cx="956" cy="375" r="1.4" fill="#EDE1FA" opacity="0.65"/>
+
+    <!-- Right meadow stylized tiny blossoms & flecks -->
+    <g transform="translate(1068,373)">
+      <circle cx="0" cy="-2.0" r="1.4" fill="#F8CCD9"/>
+      <circle cx="2.0" cy="0" r="1.4" fill="#F8CCD9"/>
+      <circle cx="0" cy="2.0" r="1.4" fill="#F8CCD9"/>
+      <circle cx="-2.0" cy="0" r="1.4" fill="#F8CCD9"/>
+      <circle cx="0" cy="0" r="1.0" fill="#FCE7B2"/>
+    </g>
+    <g transform="translate(1138,365)">
+      <circle cx="0" cy="-2.2" r="1.6" fill="#FDE4CF"/>
+      <circle cx="2.2" cy="0" r="1.6" fill="#FDE4CF"/>
+      <circle cx="0" cy="2.2" r="1.6" fill="#FDE4CF"/>
+      <circle cx="-2.2" cy="0" r="1.6" fill="#FDE4CF"/>
+      <circle cx="0" cy="0" r="1.1" fill="#F6C57D"/>
+    </g>
+    <g transform="translate(1214,358)">
+      <circle cx="0" cy="-2.2" r="1.5" fill="#EDE1FA"/>
+      <circle cx="2.2" cy="0" r="1.5" fill="#EDE1FA"/>
+      <circle cx="0" cy="2.2" r="1.5" fill="#EDE1FA"/>
+      <circle cx="-2.2" cy="0" r="1.5" fill="#EDE1FA"/>
+      <circle cx="0" cy="0" r="1.0" fill="#F6C57D"/>
+    </g>
+    <g transform="translate(1292,368)">
+      <circle cx="0" cy="-2.2" r="1.6" fill="#F8CCD9"/>
+      <circle cx="2.2" cy="0" r="1.6" fill="#F8CCD9"/>
+      <circle cx="0" cy="2.2" r="1.6" fill="#F8CCD9"/>
+      <circle cx="-2.2" cy="0" r="1.6" fill="#F8CCD9"/>
+      <circle cx="0" cy="0" r="1.1" fill="#FCE7B2"/>
+    </g>
+    <g transform="translate(1354,356)">
+      <circle cx="0" cy="-2.4" r="1.7" fill="#FDE4CF"/>
+      <circle cx="2.4" cy="0" r="1.7" fill="#FDE4CF"/>
+      <circle cx="0" cy="2.4" r="1.7" fill="#FDE4CF"/>
+      <circle cx="-2.4" cy="0" r="1.7" fill="#FDE4CF"/>
+      <circle cx="0" cy="0" r="1.2" fill="#F6C57D"/>
+    </g>
+
+    <!-- Right tiny single-dot flecks -->
+    <circle cx="1036" cy="364" r="1.5" fill="#FCE7B2" opacity="0.78"/>
+    <circle cx="1088" cy="380" r="1.6" fill="#FDE4CF" opacity="0.85"/>
+    <circle cx="1108" cy="354" r="1.5" fill="#EDE1FA" opacity="0.82"/>
+    <circle cx="1164" cy="346" r="1.4" fill="#FDE4CF" opacity="0.82"/>
+    <circle cx="1182" cy="374" r="1.6" fill="#FCE7B2" opacity="0.86"/>
+    <circle cx="1244" cy="376" r="1.7" fill="#F8CCD9" opacity="0.88"/>
+    <circle cx="1264" cy="352" r="1.5" fill="#EDE1FA" opacity="0.85"/>
+    <circle cx="1312" cy="378" r="1.8" fill="#FDE4CF" opacity="0.9"/>
+    <circle cx="1328" cy="348" r="1.5" fill="#FCE7B2" opacity="0.86"/>
+    <circle cx="1372" cy="342" r="1.7" fill="#F8CCD9" opacity="0.88"/>
+  </g>
+</svg>
